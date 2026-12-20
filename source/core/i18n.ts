@@ -4,10 +4,12 @@ import Backend from 'i18next-http-backend';
 import { initReactI18next } from 'react-i18next';
 
 export function initI18n() {
-    i18n.use(Backend)
+    return i18n
+        .use(Backend)
         .use(LanguageDetector)
         .use(initReactI18next)
         .init({
+            supportedLngs: ['en'],
             fallbackLng: 'en',
             interpolation: {
                 escapeValue: false, // not needed for react as it escapes by default

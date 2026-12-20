@@ -10,7 +10,8 @@ Match identical tiles with each other, to make a pair. Find all the pairs to win
 
 # Development
 
-- `corepack enable`
+Use the Node.js and pnpm versions in [`.tool-versions`](.tool-versions). With [mise](https://mise.jdx.dev/), run `mise install` to install both.
+
 - `pnpm install`
 - `pnpm start`
 - `pnpm run watch`

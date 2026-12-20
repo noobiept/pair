@@ -38,9 +38,7 @@ type ResetSelectionAction = {
 };
 
 export type GameAction =
-    | SelectTileAction
-    | ResetGridAction
-    | ResetSelectionAction;
+    SelectTileAction | ResetGridAction | ResetSelectionAction;
 
 export type GridPosition = {
     imageName: string;
